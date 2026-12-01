@@ -1,0 +1,26 @@
+{
+  "name": "mcp-scout",
+  "version": "0.1.0",
+  "private": true,
+  "files": ["dist/", "README.md", "LICENSE"],
+  "type": "module",
+  "description": "Local MCP server for research tools and GPU course-video transcription.",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "build:watch": "tsc --watch",
+    "test": "npm run build && node --test \"tests/**/*.test.js\"",
+    "smoke:github": "npm run build && node scripts/smokeGithub.mjs",
+    "smoke:registry": "npm run build && node scripts/smokeRegistry.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "@types/node": "^24.0.0"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mcp-scout": {
+      "command": "node",
+      "args": [".../mcp_toolkit/dist/server.js"]
+    }
+  }
+}
